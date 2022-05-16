@@ -84,7 +84,7 @@ In the `EtherscanAPI.swift` class we utilize [Etherscan’s](https://docs.ethers
 
 **ex. `TokenGatedChatUseCase: 145 - 183`**
 
-![Screen Shot 2022-05-16 at 5.10.52 PM.png](Token%20Gated%20Chat%20Docs%20d649c87cf0ac4019af277057c91eed88/Screen_Shot_2022-05-16_at_5.10.52_PM.png)
+<img alt="Screen_Shot_2022-05-16_at_5 10 52_PM" src="https://user-images.githubusercontent.com/4513587/168687734-a17972b4-0aed-435e-92e6-5fcd548eae5d.png">
 
 If the result is bigger than zero, that means the user’s wallet contains at least one token required to enter the chatroom. 
 
@@ -94,7 +94,7 @@ Now that we know whether the user is allowed to enter a chatroom, we can utilize
 
 **ex. `TokenGatedChatUseCase: 108`**
 
-![Screen Shot 2022-05-16 at 5.18.49 PM.png](Token%20Gated%20Chat%20Docs%20d649c87cf0ac4019af277057c91eed88/Screen_Shot_2022-05-16_at_5.18.49_PM.png)
+<img alt="Screen_Shot_2022-05-16_at_5 18 49_PM" src="https://user-images.githubusercontent.com/4513587/168687775-bbc9a665-d2a6-4c65-b063-e85e78c07e16.png">
 
 # Conclusion
 
