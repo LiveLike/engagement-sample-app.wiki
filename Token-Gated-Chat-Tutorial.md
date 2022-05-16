@@ -1,5 +1,3 @@
-# Token Gated Chat Docs
-
 This token gate chat tutorial aims to showcase how a non fungible token can be used to grant or refuse user access to a chatroom. 
 
 # Prerequisites
