@@ -33,6 +33,7 @@ At some point of your integration you will need a way to query the Etherium bloc
 Etherscan is a service that allows you to explore and search the Ethereum blockchain for transactions, addresses, tokens, prices and other activities taking place on Ethereum. In addition they offer an [API](https://etherscan.io/apis) which can be utilized to perform appropriate queries on the blockchain. 
 
 In order to use their API, an API Key is required. To create an API Key, see the [following instructions](https://info.etherscan.com/api-keys/). 
+Once an API key is acquired, pass it in the `EtherscanAPI` constructor in `TokenGatedChatUseCase.swift:147`
 
 ## Integration
 
@@ -79,6 +80,8 @@ Now that we have the user’s wallet address and a smart contract address from w
 Querying the blockchain can be done in many different ways, third party services like [Infura](https://infura.io/) and [Alchemy](https://www.alchemy.com/) can be utilized to get access to a public node. For the simplicity of this use case, we chose to use Etherscan, which is a service that lets users scan the Etherium blockchain for free.
 
 In the `EtherscanAPI.swift` class we utilize [Etherscan’s](https://docs.etherscan.io/api-endpoints/tokens#get-erc20-token-account-balance-for-tokencontractaddress) `getERC20TokenBalance()` function in order to retrieve a token balance based on the provided wallet and contract address.
+
+> **Reminder:** Pass the Etherscan API Key into the `EtherscanAPI` constructor in `TokenGatedChatUseCase.swift:147`
 
 **ex. `TokenGatedChatUseCase: 145 - 183`**
 
